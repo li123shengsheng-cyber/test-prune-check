@@ -1,0 +1,37 @@
+{
+  "author": "li123shengsheng-cyber",
+  "bin": {
+    "test-prune-check": "./bin/test-prune-check.js"
+  },
+  "description": "Your test suite keeps growing and never shrinks — scan it for tests that assert nothing, are skipped, duplicated, focused by accident or just dead weight, scored 0-100 with a plain-language verdict. Zero dependencies.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/li123shengsheng-cyber/test-prune-check",
+  "keywords": [
+    "testing",
+    "test-quality",
+    "cli",
+    "developer-tools",
+    "code-review",
+    "technical-debt"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "test-prune-check",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/li123shengsheng-cyber/test-prune-check.git"
+  },
+  "scripts": {
+    "test": "node --test test/test-prune-check.test.js"
+  },
+  "version": "0.1.0"
+}
